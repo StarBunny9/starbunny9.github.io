@@ -24,10 +24,16 @@ body {
     background-color: lightblue;
 }
 .projects-body{
-    background-color: rgb(255, 220, 255);
+    background-color: rgb(255, 200, 255);
 }
 .project-page-body{
     background-color: rgb(220, 255, 220);
+}
+.puzzlepals-body{
+    background-color: rgb(190, 190, 255);
+}
+.fluidsim-body{
+    background-color: rgb(255, 220, 255);
 }
 ul.nav {
     list-style-type: none;
