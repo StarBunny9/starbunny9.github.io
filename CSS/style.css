@@ -231,4 +231,5 @@ details p{
 }
 details summary{
     font-size: large;
+    font-weight: bold;
 }
