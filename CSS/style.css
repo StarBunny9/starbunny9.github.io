@@ -133,6 +133,8 @@ ul.nav li a {
 }
 .heading p {
     white-space: nowrap;
+    font-weight:bold;
+    font-size: large;
     margin: 0;
 }
 .heading span {
@@ -226,4 +228,7 @@ details p{
 .video-area video{
     outline: 2px solid black;
     box-shadow: 3px 3px 1px rgba(0, 0, 0, 0.500);
+}
+details summary{
+    font-size: large;
 }
