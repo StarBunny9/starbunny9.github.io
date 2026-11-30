@@ -118,6 +118,9 @@ ul.nav li a {
 
     overflow-y: scroll;
 }
+.content-text{
+    padding: 0 10px 10px 10px;
+}
 .back-button{
     display: flex;
     background-color: white;
@@ -181,13 +184,13 @@ ul.nav li a {
     grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
 }
 .gallery.puzzlepals figure{
-    margin: 10px;
+    margin: 0px;
 }
 .gallery.exhibition{
     grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
 }
 .gallery.exhibition figure{
-    margin: 10px;
+    margin: 0;
 }
 
 .gallery figure figcaption{
@@ -205,7 +208,7 @@ ul.nav li a {
     transform: scale(1.03);
 }
 details{
-    margin: 10px 0px 10px 0px;
+    margin: 10px 0 10px 0;
     padding: 10px;
     outline: 1px solid black;
     box-shadow: 3px 3px 1px rgba(0, 0, 0, 0.500);
@@ -238,4 +241,8 @@ details p{
 details summary{
     font-size: large;
     font-weight: bold;
+}
+
+script{
+    overflow-x: scroll;
 }

@@ -4,6 +4,8 @@
     <meta charset="UTF-8">
     <title>SPH Fluid Simulation</title>
     <link rel="stylesheet" href="/CSS/style.css">
+    <link href="/CSS/prism.css" rel="stylesheet"/>
+    <script src="/JS/prism.js"></script>
 </head>
 
 <body class="fluidsim-body">
@@ -26,7 +28,7 @@
         </ul>
 
         <header class="heading">
-            <p style="font-weight:bold">Information</p>
+            <p>Information</p>
             <span></span>
         </header>
 
@@ -38,58 +40,67 @@
         </ul>
 
         <header class="heading">
-            <p style="font-weight:bold">Project Description</p>
+            <h2>Project Description</h2>
             <span></span>
         </header>
+        <div class="content-text">
+            <p>
+                Please check out this project's <a href="https://github.com/StarBunny9/SPH-Fluid-Simulation/wiki">GitHub Wiki</a> for code snippets and details about
+                the implementation process, benchmarks, tests, analysis and research.
+            </p>
+            <p>
+                This is a personal university project where I attempted to make an SPH (Smoothed Particle Hydrodynamics)
+                simulation. It is mostly based on
+                <a href="https://matthias-research.github.io/pages/publications/sca03.pdf">this paper</a>
+                (Müller, Charypar & Gross, 2003) and
+                <a href="https://github.com/SebLague/Fluid-Sim">Sebastian Lague's implementation in unity</a>.
+                Except I tried to make this in C++ and OpenGL to generalise it and learn more on how it could
+                connect to an engine on it's own. Besides learning how to make a fluid simulation,
+                the goal of this project was also to do a benchmark and analysis on optimisations.
+                In this case I learned how to write an OpenGL compute shader containing all the
+                simulation math and handle communication between the CPU and GPU.
+                The benchmark clearly confirmed a reduction in time complexity of
+                <math>
+                    <mi>O</mi>
+                    <mo>(</mo>
+                    <msup><mi>n</mi><mn>2</mn></msup>
+                    <mo>)</mo>
+                </math>
+                to
+                <math>
+                    <mi>O</mi>
+                    <mo>(</mo>
+                    <mi>n</mi>
+                    <mo>)</mo>
+                </math>
+                when using the compute shaders, without any major error points or weird behaviour.
+            </p>
+        </div>
 
-        <p>
-            Please check out this project's <a href="https://github.com/StarBunny9/SPH-Fluid-Simulation/wiki">GitHub Wiki</a> for details about
-            the implementation process, benchmarks, tests, analysis and research.
-        </p>
-        <p>
-            This is a personal university project where I attempted to make an SPH (Smoothed Particle Hydrodynamics)
-            simulation. It is mostly based on
-            <a href="https://matthias-research.github.io/pages/publications/sca03.pdf">this paper</a>
-            (Müller, Charypar & Gross, 2003) and
-            <a href="https://github.com/SebLague/Fluid-Sim">Sebastian Lague's implementation in unity</a>.
-            Except I tried to make this in C++ and OpenGL to generalise it and learn more on how it could
-            connect to an engine on it's own. Besides learning how to make a fluid simulation,
-            the goal of this project was also to do a benchmark and analysis on optimisations.
-            In this case I learned how to write an OpenGL compute shader containing all the
-            simulation math and handle communication between the CPU and GPU.
-            The benchmark clearly confirmed a reduction in time complexity of
-            <math>
-                <mi>O</mi>
-                <mo>(</mo>
-                <msup><mi>n</mi><mn>2</mn></msup>
-                <mo>)</mo>
-            </math>
-            to
-            <math>
-                <mi>O</mi>
-                <mo>(</mo>
-                <mi>n</mi>
-                <mo>)</mo>
-            </math>
-            when using the compute shaders, without any major error points or weird behaviour.
-        </p>
-
-        <details>
-            <summary>Reflection</summary>
+        <header class="heading">
+            <h2>Reflection</h2>
+            <span></span>
+        </header>
+        <div class="content-text">
             <p>I am really proud of the result, and it's almost exactly as I had hoped it would be.
                 Playing around with the fluid is really satisfying and has probably
                 distracted me for multiple hours during the development.</p>
             <p>Seeing the particles behave more and more like a real fluid with every iteration was very rewarding,
                 and this has definitely thought me that perseverance and trusting the process are key to finishing a project.</p><p>
-                I was also surprised that compute shaders are not as scary as I had thought and this definitely opened the door for me to use it in future projects as well.</p>
+            I was also surprised that compute shaders are not as scary as I had thought and this definitely opened the door for me to use it in future projects as well.</p>
             <p>Gathering data and doing data analysis felt very familiar since I have done lots of experiments
-                when I was studying Applied Physics that required me to create a goal/hypothesis, write methods,
-                do error estimation, data collection, calculations, analysis, and finally a discussion and conclusion.</p>
+                when I was studying Applied Physics. This required me to create a goal/hypothesis, write methods,
+                do error estimation, data collection, calculations, analysis, and finally a discussion and conclusion.
+                Which made me very prepared to tackle this with the fluid simulation!</p>
             <p>Something I would still love to implement some day is interaction with other objects.
                 For example a cube/square that floats on top of the liquid and is able to push around particles.</p>
-        </details>
-        <details>
-            <summary>Videos</summary>
+        </div>
+
+        <header class="heading">
+            <h2 style="font-weight:bold">Videos and Screenshots</h2>
+            <span></span>
+        </header>
+        <div class="content-text">
             <div class="video-area">
                 <video width="100%" height="auto" controls>
                     <source src="/Assets/Images/FluidSimulation/Simulation_With_Gravity.mp4" type="video/mp4">
@@ -98,20 +109,28 @@
                     <source src="/Assets/Images/FluidSimulation/Simulation_Without_Gravity.mp4" type="video/mp4">
                 </video>
             </div>
-        </details>
-
-
-        <div class="gallery">
-            <img src="/Assets/Images/FluidSimulation/PurpleYellow.png" alt="PurpleYellow">
-            <img src="/Assets/Images/FluidSimulation/Lava.png" alt="Lava">
-            <img src="/Assets/Images/FluidSimulation/Foamy.png" alt="Foamy">
-            <img src="/Assets/Images/FluidSimulation/PinkWave.png" alt="PinkWave">
-            <img src="/Assets/Images/FluidSimulation/BlueJellyFish.png" alt="BlueJellyFish">
-            <img src="/Assets/Images/FluidSimulation/Ball.png" alt="Ball">
-            <img src="/Assets/Images/FluidSimulation/GreenWave.png" alt="GreenWave">
-            <img src="/Assets/Images/FluidSimulation/WaveCrash.png" alt="WaveCrash">
-            <img src="/Assets/Images/FluidSimulation/WhiteSpace.png" alt="WhiteSpace">
+            <div class="gallery">
+                <img src="/Assets/Images/FluidSimulation/PurpleYellow.png" alt="PurpleYellow">
+                <img src="/Assets/Images/FluidSimulation/Lava.png" alt="Lava">
+                <img src="/Assets/Images/FluidSimulation/Foamy.png" alt="Foamy">
+                <img src="/Assets/Images/FluidSimulation/PinkWave.png" alt="PinkWave">
+                <img src="/Assets/Images/FluidSimulation/BlueJellyFish.png" alt="BlueJellyFish">
+                <img src="/Assets/Images/FluidSimulation/Ball.png" alt="Ball">
+                <img src="/Assets/Images/FluidSimulation/GreenWave.png" alt="GreenWave">
+                <img src="/Assets/Images/FluidSimulation/WaveCrash.png" alt="WaveCrash">
+                <img src="/Assets/Images/FluidSimulation/WhiteSpace.png" alt="WhiteSpace">
+            </div>
         </div>
+
+<!--        <details>-->
+<!--            <summary>Code Snippets</summary>-->
+<!--            <details>-->
+<!--                <summary>Compute Shader</summary>-->
+<!--                <script type="text/plain" class="language-glsl"></script>-->
+<!--            </details>-->
+<!--        </details>-->
+
+
     </div>
 </div>
 </body>
