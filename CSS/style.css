@@ -225,6 +225,10 @@ body::before {
 }
 
 /* Projects.html stuff */
+.projects-list{
+    display: flex;
+    flex-direction: column;
+}
 .project{
     display: flex;
     flex-direction: row;
@@ -237,6 +241,7 @@ body::before {
     gap: 10px;
     margin: 10px;
 }
+
 .project:hover{
     transform: scale(1.03);
 }
@@ -247,10 +252,11 @@ body::before {
     border: 1px solid black;
     box-shadow: 3px 3px 1px rgba(0, 0, 0, 0.500);
 }
+
 .project-text{
     background-color: white;
     flex: 1;
-    align-self: stretch;
+    height: 100%;
     padding: 10px;
     border: 1px solid black;
     box-shadow: 3px 3px 1px rgba(0, 0, 0, 0.500);
@@ -265,6 +271,21 @@ body::before {
     border: 1px solid black;
     box-shadow: 3px 3px 1px rgba(0, 0, 0, 0.500);
     overflow-y: scroll;
+}
+
+@media (max-width: 1200px) {
+    .project{
+        flex-direction: column;
+        height: fit-content;
+    }
+    .project-image{
+        width: 100%;
+        height: 150px;
+    }
+    .project-text{
+        width: 100%;
+        height: fit-content;
+    }
 }
 
 /* content on the actual project pages */
