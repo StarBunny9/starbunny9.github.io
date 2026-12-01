@@ -71,22 +71,45 @@ body {
 
     filter: blur(10px);
 }
-ul.nav {
-    list-style-type: none;
+
+.projects-body{
+    position: relative;
+    isolation: isolate;
+}
+
+.projects-body::before {
+    content: "";
+    position: absolute;
+    inset: -500px;
+    z-index: -1;
+
+    background-image: url("/Assets/Images/Kuroq/Shooting.png");
+    transform: scale(-1,1);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    background-color: rgba(0, 255, 255, 0.9);
+    background-blend-mode: multiply;
+
+    filter: blur(10px);
+}
+
+.nav {
     background-color: white;
-    min-width: 150px;
+    max-width: 175px;
+    min-width: 175px;
     height: 200px;
     box-shadow: 5px 5px 1px rgba(0, 0, 0, 0.500);
     border: 3px black solid;
 
     display: flex;
     flex-direction: column;
-    margin: 10px;
     padding: 10px;
 
     overflow-y: scroll;
 }
-ul.nav li a {
+.nav a {
     text-decoration: none;
     color: black;
 }
@@ -101,7 +124,7 @@ ul.nav li a {
     min-height: 200px;
     max-height: 95vh;
     box-shadow: 5px 5px 1px rgba(0, 0, 0, 0.500);
-    outline: 3px black solid;
+    border: 3px black solid;
     padding: 3px;
     overflow-y: scroll;
     overflow-x: hidden;
@@ -146,7 +169,7 @@ ul.nav li a {
 
 .external-links{
     background-color: white;
-    outline: 3px solid black;
+    border: 3px solid black;
     box-shadow: 5px 5px 1px rgba(0, 0, 0, 0.500);
     padding: 5px;
 
@@ -208,7 +231,7 @@ ul.nav li a {
 
 .project-info{
     background-color: white;
-    outline: 3px solid black;
+    border: 3px solid black;
     box-shadow: 5px 5px 1px rgba(0, 0, 0, 0.500);
     padding: 3px;
 
@@ -244,32 +267,28 @@ ul.nav li a {
     align-items: center;
     height: 200px;
     background-color: white;
-    margin: 10px;
-    outline: 3px solid black;
-    overflow: clip;
     text-decoration: none;
     color: black;
     transition: transform 0.1s ease-in-out;
+    gap: 10px;
+    margin: 10px;
 }
 .project:hover{
     transform: scale(1.03);
 }
 .project-image{
-    height: auto;
-    max-height: calc(100% - 20px);
+    height: 100%;
     aspect-ratio: 1 / 1;
     object-fit: cover;
-    margin-left: 10px;
-    outline: 1px solid black;
+    border: 1px solid black;
     box-shadow: 3px 3px 1px rgba(0, 0, 0, 0.500);
 }
 .project-text{
     background-color: white;
     flex: 1;
     align-self: stretch;
-    margin: 10px;
     padding: 10px;
-    outline: 1px solid black;
+    border: 1px solid black;
     box-shadow: 3px 3px 1px rgba(0, 0, 0, 0.500);
     overflow-y: scroll;
 }
@@ -279,7 +298,7 @@ ul.nav li a {
     align-self: stretch;
     margin: 10px;
     padding: 10px;
-    outline: 1px solid black;
+    border: 1px solid black;
     box-shadow: 3px 3px 1px rgba(0, 0, 0, 0.500);
     overflow-y: scroll;
 }
@@ -319,7 +338,7 @@ ul.nav li a {
     width: calc(100% - 20px);
     object-fit: cover;
     transition: transform 0.1s ease-in-out;
-    outline: 1px solid black;
+    border: 1px solid black;
     box-shadow: 3px 3px 1px rgba(0, 0, 0, 0.500);
 }
 
@@ -355,7 +374,7 @@ ul.nav li a {
     width: 100%;
     object-fit: cover;
     transition: transform 0.1s ease-in-out;
-    outline: 1px solid black;
+    border: 1px solid black;
     box-shadow: 3px 3px 1px rgba(0, 0, 0, 0.500);
 }
 .gallery img:hover {
@@ -364,7 +383,7 @@ ul.nav li a {
 details{
     margin: 10px 0 10px 0;
     padding: 10px;
-    outline: 1px solid black;
+    border: 1px solid black;
     box-shadow: 3px 3px 1px rgba(0, 0, 0, 0.500);
 }
 details details{
@@ -378,7 +397,7 @@ details p{
     width: calc(100% - 20px);
     justify-content: center;
     aspect-ratio: 2 / 1;
-    outline: 1px solid black;
+    border: 1px solid black;
     box-shadow: 3px 3px 1px rgba(0, 0, 0, 0.500);
     margin: 0 auto;
 }
