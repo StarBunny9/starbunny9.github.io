@@ -11,7 +11,7 @@
     scrollbar-width: none;
 }
 html{
-    overflow: hidden;
+    overflow: visible;
 }
 body {
     display: flex;
