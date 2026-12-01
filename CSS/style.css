@@ -1,13 +1,14 @@
 @font-face {
     font-family: "KodeMono";
     src: url("../Assets/Fonts/Kode_Mono/KodeMono-VariableFont_ROND,wdth,wght.ttf") format("truetype");
-    font-weight: 400;
-    font-style: auto;
+    font-weight: 100 900;
+    font-style: normal;
     font-display: swap;
 }
 *{
     box-sizing: border-box;
     font-family: "KodeMono", sans-serif !important;
+    scrollbar-width: none;
 }
 body {
     display: flex;
@@ -99,7 +100,7 @@ body {
     background-color: white;
     max-width: 175px;
     min-width: 175px;
-    height: 200px;
+    height: fit-content;
     box-shadow: 5px 5px 1px rgba(0, 0, 0, 0.500);
     border: 3px black solid;
 
@@ -127,7 +128,6 @@ body {
     border: 3px black solid;
     padding: 3px;
     overflow-y: scroll;
-    overflow-x: hidden;
 }
 .main-area-image {
     width: 100%;
@@ -139,9 +139,6 @@ body {
 }
 .main-area-text {
     padding: 10px;
-}
-::-webkit-scrollbar {
-    display: none;
 }
 
 .sidebar{
@@ -176,7 +173,7 @@ body {
     overflow-y: scroll;
     overflow-x: hidden;
 
-    width: stretch;
+    width: 100%;
     max-width: 300px;
     height: fit-content;
 
@@ -190,7 +187,7 @@ body {
 .external-links p{
     display: flex;
     margin: 5px;
-    width: stretch;
+    width: 100%;
     flex: 1;
     border-radius: 2px;
     text-align: left;
@@ -199,7 +196,7 @@ body {
 .external-links a{
     display: flex;
     margin: 5px;
-    width: stretch;
+    width: 100%;
     flex: 1;
     justify-content: center;
     align-items: center;
@@ -240,7 +237,7 @@ body {
 
     align-self: flex-end;
 
-    width: stretch;
+    width: 100%;
     max-width: 300px;
     height: fit-content;
 
@@ -252,7 +249,7 @@ body {
 .project-info p{
     display: flex;
     margin: 5px;
-    width: stretch;
+    width: 100%;
     height: stretch;
     justify-content: space-between;
 }
