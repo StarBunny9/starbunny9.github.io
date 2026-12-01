@@ -14,8 +14,8 @@ html{
     overflow: visible;
 }
 body {
-    display: grid;
-    grid-template-columns: minmax(175px, 1fr) minmax(400px, 1000px) minmax(175px, 1fr);
+    display: flex;
+    flex-direction: row;
     gap: 20px;
     padding: 20px 20px 20px 20px;
     overflow-x: hidden;
@@ -94,7 +94,7 @@ body::before {
     display: flex;
     flex-direction: column;
     flex: 1;
-    min-width: 0;
+    min-width: 175px;
     gap: 20px;
 }
 .nav {
@@ -224,6 +224,23 @@ body::before {
     text-align: right;
 }
 
+@media (max-width : 640px) {
+    body{
+        display: flex;
+        flex-direction: column;
+    }
+    .sidebar{
+        width: 100%;
+        min-width: 0;
+        align-items: stretch;
+    }
+    .external-links, .project-info{
+        max-width: unset;
+        width: 100%;
+        align-self: stretch;
+    }
+}
+
 /* Projects.html stuff */
 .projects-list{
     display: flex;
@@ -349,6 +366,17 @@ body::before {
 }
 .gallery.exhibition figure{
     margin: 0;
+}
+@media (max-width: 800px) {
+    .gallery{
+        grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    }
+    .gallery.puzzlepals{
+        grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    }
+    .gallery.exhibition{
+        grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    }
 }
 
 .gallery figure figcaption{
