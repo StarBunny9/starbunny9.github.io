@@ -32,7 +32,6 @@ body::before {
     z-index: -1;
     inset: -150px;
 
-    transform: scale(-1,1);
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -52,13 +51,14 @@ body::before {
 }
 
 .fluidsim-body::before {
+    transform: scale(-1,1);
     background-image: url("/Assets/Images/FluidSimulation/GreenWave.png");
     background-color: rgba(200, 200, 200, 1);
     background-blend-mode: multiply;
 }
 
 .projects-body::before {
-
+    inset: -300px;
     background-image: url("/Assets/Images/Kuroq/Shooting.png");
     filter: blur(5px) saturate(5) contrast(0.8);
     background-color: rgba(200, 0, 255, 1);
