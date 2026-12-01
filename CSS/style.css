@@ -22,12 +22,6 @@ body {
 .home-body{
     background-color: lightblue;
 }
-.projects-body{
-    background-color: rgb(255, 200, 255);
-}
-.project-page-body{
-    background-color: rgb(220, 255, 220);
-}
 .puzzlepals-body{
     position: relative;
     isolation: isolate;
