@@ -10,6 +10,9 @@
     font-family: "KodeMono", sans-serif !important;
     scrollbar-width: none;
 }
+html{
+    overflow: hidden;
+}
 body {
     display: flex;
     flex-direction: row;
