@@ -217,14 +217,14 @@ body::before {
     display: flex;
     margin: 5px;
     width: 100%;
-    height: stretch;
+    height: 100%;
     justify-content: space-between;
 }
 .project-info p span:last-child {
     text-align: right;
 }
 
-@media (max-width : 640px) {
+@media (max-width : 1000px) {
     body{
         display: flex;
         flex-direction: column;
@@ -276,21 +276,30 @@ body::before {
     gap: 10px;
     align-items: center;
 }
-.tags {
+.project-outline h3{
+    text-wrap: wrap;
+    display: inline-block;
     width: fit-content;
+}
+.tags {
+    flex: 1;
     display: flex;
     flex-direction: row;
     gap: 10px;
+    justify-content: center;
 }
-.tags p{
+.tags div{
     background-color: rgba(0, 0, 0, 0.1);
     border-radius: 5px;
     border: 1px rgba(0, 0, 0, 0.2) solid;
     padding: 3px;
     font-size: small;
+    text-align: center;
+    align-self: center;
+    text-wrap: nowrap;
 }
 .project-date{
-    flex: 1;
+    width: fit-content;
     display: flex;
     flex-direction: row;
     gap: 10px;
@@ -304,6 +313,8 @@ body::before {
     padding: 3px;
     font-size: large;
     font-weight: bold;
+    text-wrap: wrap;
+    text-align: right;
 }
 
 .project-text{
@@ -321,7 +332,7 @@ body::before {
     margin: 0;
 }
 
-@media (max-width: 1200px) {
+@media (max-width: 1310px) {
     .project{
         flex-direction: column;
         height: fit-content;
@@ -335,6 +346,15 @@ body::before {
         height: fit-content;
         border: 1px solid black;
         border-top: 0;
+    }
+}
+@media (max-width: 600px) {
+    .tags{
+        display: none;
+    }
+    .project-date{
+        flex: 1;
+        justify-content: flex-end;
     }
 }
 
